@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习通章节课件提取"
+  short_description: "按章节批量保存学习通课件，生成 PDF、PPTX 和带书签的合订本"
+  default_prompt: "用 $chaoxing-chapter-export 批量导出这门学习通课程的章节课件，先给我第一份 PDF，再按章节整理全套文件。"

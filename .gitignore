@@ -1,0 +1,9 @@
+.course/
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+*.pptx
+*.png
+*.json
+.env
